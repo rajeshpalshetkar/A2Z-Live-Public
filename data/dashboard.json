@@ -1,0 +1,1060 @@
+{
+  "app": "A2Z Live",
+  "language": "hi",
+  "generated_at": "2026-12-12T20:48:29.663173+00:00",
+  "timezone": "Asia/Kolkata",
+  "freshness_policy": {
+    "description": "Each section reports its own last attempt and last successful update.",
+    "stale_data_warning": "Data marked stale is retained from the last successful fetch and must not be presented as live/current."
+  },
+  "sections": {
+    "weather": {
+      "items": [
+        {
+          "city": "Mumbai",
+          "current": {
+            "time": "2026-12-13T02:15",
+            "interval": 900,
+            "temperature_2m": 23.9,
+            "relative_humidity_2m": 70,
+            "apparent_temperature": 25.9,
+            "precipitation": 0.0,
+            "weather_code": 0,
+            "wind_speed_10m": 6.3
+          },
+          "today": {
+            "time": [
+              "2026-12-13"
+            ],
+            "temperature_2m_max": [
+              30.9
+            ],
+            "temperature_2m_min": [
+              22.7
+            ],
+            "precipitation_probability_max": [
+              0
+            ]
+          },
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/",
+          "fetched_at": "2026-12-12T20:48:24.941411+00:00",
+          "status": "ok"
+        },
+        {
+          "city": "Delhi",
+          "current": {
+            "time": "2026-12-13T02:15",
+            "interval": 900,
+            "temperature_2m": 13.2,
+            "relative_humidity_2m": 93,
+            "apparent_temperature": 12.9,
+            "precipitation": 0.0,
+            "weather_code": 0,
+            "wind_speed_10m": 6.6
+          },
+          "today": {
+            "time": [
+              "2026-12-13"
+            ],
+            "temperature_2m_max": [
+              19.6
+            ],
+            "temperature_2m_min": [
+              11.5
+            ],
+            "precipitation_probability_max": [
+              0
+            ]
+          },
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/",
+          "fetched_at": "2026-12-12T20:48:25.072373+00:00",
+          "status": "ok"
+        },
+        {
+          "city": "Ratnagiri",
+          "current": {
+            "time": "2026-12-13T02:15",
+            "interval": 900,
+            "temperature_2m": 24.5,
+            "relative_humidity_2m": 52,
+            "apparent_temperature": 24.6,
+            "precipitation": 0.0,
+            "weather_code": 0,
+            "wind_speed_10m": 7.3
+          },
+          "today": {
+            "time": [
+              "2026-12-13"
+            ],
+            "temperature_2m_max": [
+              31.1
+            ],
+            "temperature_2m_min": [
+              22.7
+            ],
+            "precipitation_probability_max": [
+              0
+            ]
+          },
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/",
+          "fetched_at": "2026-12-12T20:48:25.158824+00:00",
+          "status": "ok"
+        },
+        {
+          "city": "Bengaluru",
+          "current": {
+            "time": "2026-12-13T02:15",
+            "interval": 900,
+            "temperature_2m": 18.2,
+            "relative_humidity_2m": 83,
+            "apparent_temperature": 19.1,
+            "precipitation": 0.0,
+            "weather_code": 1,
+            "wind_speed_10m": 5.4
+          },
+          "today": {
+            "time": [
+              "2026-12-13"
+            ],
+            "temperature_2m_max": [
+              30.9
+            ],
+            "temperature_2m_min": [
+              16.3
+            ],
+            "precipitation_probability_max": [
+              0
+            ]
+          },
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/",
+          "fetched_at": "2026-12-12T20:48:25.244950+00:00",
+          "status": "ok"
+        }
+      ],
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663143+00:00",
+        "last_success_at": "2026-12-12T20:48:29.663143+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    },
+    "currency": {
+      "status": "ok",
+      "base": "USD",
+      "date": "2026-12-11",
+      "rates": {
+        "AUD": 1.5306,
+        "CAD": 1.4348,
+        "EUR": 0.92421,
+        "GBP": 0.77177,
+        "INR": 92.42,
+        "JPY": 161.2
+      },
+      "source": "Frankfurter",
+      "source_url": "https://frankfurter.dev/",
+      "fetched_at": "2026-12-12T20:48:25.395624+00:00",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:25.395624+00:00",
+        "last_success_at": "2026-12-12T20:48:25.395624+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    },
+    "stock_market": {
+      "status": "not_configured",
+      "message": "A licensed market-data provider is required.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663154+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "gold_silver": {
+      "status": "not_configured",
+      "message": "A verified bullion-data provider is required.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663157+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "fuel": {
+      "status": "not_configured",
+      "message": "A verified India fuel-price provider is required.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663159+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "cricket": {
+      "status": "not_configured",
+      "message": "A provider with suitable live-score rights is required.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663162+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "national_news": {
+      "status": "partial",
+      "items": [
+        {
+          "title": "800 stranded on Srinagar-Leh highway amid heavy snowfall; rescue ops on",
+          "url": "https://timesofindia.indiatimes.com/city/srinagar/800-people-200-vehicles-stranded-on-srinagar-leh-highway-amid-heavy-snowfall-rescue-operation-underway/articleshow/136685477.cms",
+          "published_at": "2026-12-12T17:28:58+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Miami G20: Trump confirms bilateral with PM Modi, says India-US trade deal ‘going fine’",
+          "url": "https://timesofindia.indiatimes.com/india/miami-g20-visit-trump-confirms-bilateral-meeting-with-pm-modi-says-india-us-trade-deal-going-fine/articleshow/136687596.cms",
+          "published_at": "2026-12-12T18:18:34+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Supriya Sule hints at 3rd front, says parties between BJP &amp; Congress should come together",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/amid-mva-tensions-supriya-sule-hints-at-third-front-says-parties-between-bjp-and-congress-should-come-together/articleshow/136680994.cms",
+          "published_at": "2026-12-12T12:55:53+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Jeff Bezos’ ex-wife donates $20m to world’s largest American Indian art museum",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/jeff-bezos-ex-wife-mackenzie-scott-who-sold-half-of-her-amazon-shares-donates-20-million-to-heard-museum-largest-private-nonprofit-in-the-world-dedicated-to-american-indian-art-joins-countless-people-who-have-/articleshow/136675975.cms",
+          "published_at": "2026-12-12T08:18:08+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Trump raises voice at Zelenskyy in tense call, tells him to negotiate with Putin",
+          "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
+          "published_at": "2026-12-12T17:54:47+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "US couple withheld $7,996 from builder; court orders $92,921 fees recalculated",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-texas-couple-withheld-a-7996-48-payment-on-a-garage-and-apartment-project-and-sued-their-builder-who-was-awarded-92921-34-in-legal-fees-appeals-judges-have-upheld-the-debt-but-ordered-the-fees-recalculated/articleshow/136647981.cms",
+          "published_at": "2026-12-12T20:29:00+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Trump to sign Vietnam trade deal, host Xi Jinping for private dinner at G20 summit",
+          "url": "https://timesofindia.indiatimes.com/world/us/trump-to-sign-vietnam-trade-deal-host-xi-for-private-dinner-at-g20-summit-india-announcement-possible/articleshow/136689044.cms",
+          "published_at": "2026-12-12T19:49:37+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Nipah cases rise to 7 in T'gana, 299 quarantined; Haryana asks hospitals to stock PPE kits",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/nipah-cases-rise-to-7-in-telangana-299-under-home-quarantine-and-280-in-hospital-isolation-haryana-issues-advisory-on-symptoms-food-precautions-surveillance-and-hospital-preparedness/articleshow/136684680.cms",
+          "published_at": "2026-12-12T16:34:32+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Pakistan: 8 soldiers killed as militants ambush military convoy in Balochistan",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/8-soldiers-killed-as-militants-ambush-military-convoy-in-pakistans-balochistan/articleshow/136685711.cms",
+          "published_at": "2026-12-12T17:01:19+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Two US runners carry collapsed rival to finish; all 3 qualify for Boston",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-san-francisco-runner-collapsed-just-metres-from-the-finish-of-a-marathon-when-two-competitors-stopped-to-carry-him-across-the-line-all-three-still-finished-in-times-fast-enough-to-qualify-for-boston/articleshow/136650536.cms",
+          "published_at": "2026-12-12T20:24:00+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "New York motorists win up to $45m settlement over unlawful $30 traffic fee",
+          "url": "https://timesofindia.indiatimes.com/world/us/new-yorks-suffolk-county-charged-motorists-an-additional-30-on-red-light-camera-tickets-a-fee-ruled-unlawful-in-2023-a-judge-has-now-approved-a-settlement-worth-up-to-45-million-for-eligible-claimants/articleshow/136647246.cms",
+          "published_at": "2026-12-12T19:30:00+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Govt confirms Jan 1 as start date for SIM binding on WhatsApp and Telegram apps",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/government-confirms-january-1-as-start-date-for-sim-binding-on-messaging-apps-what-it-means-for-whatsapp-and-telegram-users/articleshow/136685567.cms",
+          "published_at": "2026-12-12T17:02:53+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Irish mother reunites with 2 sons after 56 months and 10 trips to Egypt",
+          "url": "https://timesofindia.indiatimes.com/world/europe/in-2022-an-irish-mother-went-to-egypt-on-a-family-holiday-but-returned-without-her-two-sons-when-their-father-refused-to-let-them-leave-56-months-and-10-trips-to-egypt-later-she-has-finally-brought-them-home/articleshow/136628944.cms",
+          "published_at": "2026-12-11T09:42:00+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "US-Saudi nuclear deal hinges on Riyadh recognising Israel: Report",
+          "url": "https://timesofindia.indiatimes.com/world/us/us-saudi-nuclear-deal-hinges-on-riyadh-recognising-israel-report/articleshow/136686848.cms",
+          "published_at": "2026-12-12T17:40:43+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Trump admin loses $31m California funding case over non-citizen truck licences",
+          "url": "https://timesofindia.indiatimes.com/world/us/a-us-appeals-court-rules-the-trump-administration-unlawfully-withheld-highway-funds-from-california-over-licences-issued-to-non-citizen-truck-drivers-allowing-the-state-to-resume-issuing-them/articleshow/136675084.cms",
+          "published_at": "2026-12-12T17:38:26+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Anthony Joshua's plans for a big family resurface amid Nicole Osbourne relationship",
+          "url": "https://timesofindia.indiatimes.com/sports/international-sports/i-want-to-have-loads-anthony-joshuas-plans-for-a-big-family-resurface-amid-complicated-relationship-with-nicole-osbourne/articleshow/136681911.cms",
+          "published_at": "2026-12-12T13:32:42+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Patrick Mahomes and Brittany Mahomes donate $15,000 to help Kansas City children",
+          "url": "https://timesofindia.indiatimes.com/sports/nfl/news/patrick-mahomes-and-brittany-mahomes-donate-15000-to-ensure-no-child-in-kansas-city-has-to-sleep-on-the-floor-ahead-of-bengals-clash/articleshow/136681183.cms",
+          "published_at": "2026-12-12T12:59:14+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "India survive late scare against SA as one-off women's Test ends in thrilling draw",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/india-survive-late-scare-against-south-africa-as-one-off-womens-test-ends-in-thrilling-draw/articleshow/136685221.cms",
+          "published_at": "2026-12-12T16:46:12+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Microsoft 365 down again: Users report sign-in issues, Outlook outage",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-says-it-is-investigating-sign-in-errors-affecting-some-microsoft-365-users/articleshow/136685087.cms",
+          "published_at": "2026-12-12T16:30:49+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Nipah vaccine race: Oxford, Moderna candidates in human trials; where does India stand",
+          "url": "https://timesofindia.indiatimes.com/india/nipah-vaccine-race-oxford-moderna-candidates-in-human-trials-indias-gennova-at-early-stage/articleshow/136675962.cms",
+          "published_at": "2026-12-12T08:37:23+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Watch: Scientists create world’s tiniest Christmas tree, make it twinkle",
+          "url": "https://timesofindia.indiatimes.com/science/watch-scientists-create-worlds-tiniest-christmas-tree-make-it-twinkle/articleshow/136684817.cms",
+          "published_at": "2026-12-12T16:24:22+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Thousands protest across Germany after far-right AfD candidate becomes governor",
+          "url": "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms",
+          "published_at": "2026-12-12T17:11:25+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Explosions, gunfire reported as BSF foils suspected terror infiltration in J&amp;K",
+          "url": "https://timesofindia.indiatimes.com/india/blasts-and-gunfire-as-bsf-foils-major-infiltration-bid-at-jk-border/articleshow/136684788.cms",
+          "published_at": "2026-12-12T16:13:06+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "Vandalur tiger sighted six times in 7 hrs; officials say it's gritty, brisk &amp; healthy",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/vandalur-tiger-sighted-six-times-in-seven-hours-officials-say-it-is-gritty-brisk-and-healthy-and-might-have-eaten-smaller-mammals-and-birds/articleshow/136684844.cms",
+          "published_at": "2026-12-12T16:15:38+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        },
+        {
+          "title": "After Kirti Azad, Yusuf Pathan sends defamation notice to Mahua over 'traitor' remark",
+          "url": "https://timesofindia.indiatimes.com/india/after-kirti-azad-yusuf-pathan-sends-defamation-notice-to-mahua-moitra-over-traitor-remark/articleshow/136682731.cms",
+          "published_at": "2026-12-12T14:28:57+00:00",
+          "source": "Times of India - Top Stories",
+          "source_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+        }
+      ],
+      "feeds": [
+        {
+          "source": "Press Information Bureau (India)",
+          "status": "error",
+          "error": "ParseError"
+        },
+        {
+          "source": "Times of India - Top Stories",
+          "status": "ok",
+          "items": 25
+        }
+      ],
+      "fetched_at": "2026-12-12T20:48:28.674398+00:00",
+      "content_policy": "Headlines and source links only; open the publisher for the full article.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:28.674398+00:00",
+        "last_success_at": "2026-12-12T20:48:28.674398+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    },
+    "international_news": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T18:15:40+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T11:33:13+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T19:36:43+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T19:03:04+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T12:44:39+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T13:56:31+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T07:42:08+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T14:21:38+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T11:14:55+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T06:02:14+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T18:35:31+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+          "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T19:32:10+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+          "url": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T17:48:41+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T17:03:26+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T15:11:21+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T12:32:25+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:42:04+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T20:56:01+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T17:59:21+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+          "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T23:09:01+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T16:43:48+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T09:45:23+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T08:58:59+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-10T22:12:55+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        },
+        {
+          "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T00:57:03+00:00",
+          "source": "BBC World",
+          "source_url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+        }
+      ],
+      "feeds": [
+        {
+          "source": "BBC World",
+          "status": "ok",
+          "items": 25
+        },
+        {
+          "source": "Al Jazeera English",
+          "status": "ok",
+          "items": 1
+        }
+      ],
+      "fetched_at": "2026-12-12T20:48:29.101723+00:00",
+      "content_policy": "Headlines and source links only; open the publisher for the full article.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.101723+00:00",
+        "last_success_at": "2026-12-12T20:48:29.101723+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    },
+    "government": {
+      "status": "error",
+      "items": {
+        "connection_test": {
+          "host": "api.data.gov.in",
+          "checked_at": "2026-12-12T20:47:10.558138+00:00",
+          "api_key_used": false,
+          "dns": {
+            "status": "ok",
+            "addresses": [
+              "164.100.61.198"
+            ]
+          },
+          "https": {
+            "status": "error",
+            "error": "Timeout",
+            "message": "DNS succeeded, but HTTPS request timed out."
+          },
+          "status": "error"
+        },
+        "pm_kisan_official_portal": {
+          "status": "error",
+          "source": "PM-KISAN official portal",
+          "source_url": "https://www.pmkisan.gov.in/",
+          "error": "SSLError"
+        },
+        "pm_kisan_beneficiaries": {
+          "status": "error",
+          "title": "Village and Gender-wise Beneficiaries Count under PM-KISAN Scheme",
+          "resource_id": "388208c6-d82a-4190-90df-91aa2c326fec",
+          "error": "Timeout",
+          "message": "data.gov.in did not respond before the timeout, even after retries."
+        }
+      },
+      "fetched_at": "2026-12-12T20:48:29.102243+00:00",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.102243+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "railway": {
+      "status": "not_configured",
+      "message": "A reliable railway data source and usage terms are required.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.663168+00:00",
+        "last_success_at": null,
+        "stale": false,
+        "data_state": "unavailable"
+      }
+    },
+    "technology": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+          "published_at": "2026-12-12T20:00:00+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+          "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+          "published_at": "2026-12-12T18:06:17+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "published_at": "2026-12-12T18:00:00+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "published_at": "2026-12-12T17:27:55+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "The best apps for tracking your reading and discovering new books",
+          "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+          "published_at": "2026-12-12T16:35:55+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+          "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+          "published_at": "2026-12-12T16:12:00+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "published_at": "2026-12-12T00:11:21+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "published_at": "2026-12-11T20:57:05+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+          "published_at": "2026-12-11T18:35:40+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+          "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+          "published_at": "2026-12-11T17:45:13+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "published_at": "2026-12-11T16:10:27+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "published_at": "2026-12-11T16:05:06+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Jensen Huang had another bad day in Congress",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "published_at": "2026-12-11T15:59:27+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "published_at": "2026-12-11T07:41:20+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+          "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+          "published_at": "2026-12-11T06:13:00+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "published_at": "2026-12-11T00:55:42+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+          "published_at": "2026-12-10T23:08:36+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+          "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+          "published_at": "2026-12-10T22:56:36+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+          "published_at": "2026-12-10T22:26:15+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+          "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+          "published_at": "2026-12-10T21:58:08+00:00",
+          "source": "TechCrunch",
+          "source_url": "https://techcrunch.com/feed/"
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T11:14:55+00:00",
+          "source": "BBC Technology",
+          "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+        },
+        {
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T21:49:15+00:00",
+          "source": "BBC Technology",
+          "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+        },
+        {
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T20:56:01+00:00",
+          "source": "BBC Technology",
+          "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+        },
+        {
+          "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T16:21:44+00:00",
+          "source": "BBC Technology",
+          "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+        },
+        {
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-11T16:02:35+00:00",
+          "source": "BBC Technology",
+          "source_url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+        }
+      ],
+      "feeds": [
+        {
+          "source": "TechCrunch",
+          "status": "ok",
+          "items": 20
+        },
+        {
+          "source": "BBC Technology",
+          "status": "ok",
+          "items": 5
+        }
+      ],
+      "fetched_at": "2026-12-12T20:48:29.277038+00:00",
+      "content_policy": "Headlines and source links only; open the publisher for the full article.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.277038+00:00",
+        "last_success_at": "2026-12-12T20:48:29.277038+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    },
+    "ai_updates": {
+      "status": "ok",
+      "items": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "published_at": "2026-12-10T14:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "published_at": "2026-12-10T12:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "published_at": "2026-12-09T18:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "published_at": "2026-12-09T16:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "published_at": "2026-12-08T18:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "published_at": "2026-12-08T08:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "published_at": "2026-12-05T09:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "published_at": "2026-12-04T16:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "published_at": "2026-12-03T14:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "published_at": "2026-12-03T08:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "published_at": "2026-12-02T01:05:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "published_at": "2026-12-02T08:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        },
+        {
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "published_at": "2026-12-02T00:00:00+00:00",
+          "source": "OpenAI News",
+          "source_url": "https://openai.com/news/rss.xml"
+        }
+      ],
+      "feeds": [
+        {
+          "source": "OpenAI News",
+          "status": "ok",
+          "items": 25
+        },
+        {
+          "source": "Google DeepMind Blog",
+          "status": "ok",
+          "items": 1
+        }
+      ],
+      "fetched_at": "2026-12-12T20:48:29.662592+00:00",
+      "content_policy": "Headlines and source links only; open the publisher for the full article.",
+      "_meta": {
+        "last_attempt_at": "2026-12-12T20:48:29.662592+00:00",
+        "last_success_at": "2026-12-12T20:48:29.662592+00:00",
+        "stale": false,
+        "data_state": "fresh"
+      }
+    }
+  }
+}
